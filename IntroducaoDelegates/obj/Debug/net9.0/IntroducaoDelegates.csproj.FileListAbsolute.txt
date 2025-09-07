@@ -1,0 +1,14 @@
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção13\Introdução aos Delegates\IntroducaoDelegates\IntroducaoDelegates\bin\Debug\net9.0\IntroducaoDelegates.exe
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção13\Introdução aos Delegates\IntroducaoDelegates\IntroducaoDelegates\bin\Debug\net9.0\IntroducaoDelegates.deps.json
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção13\Introdução aos Delegates\IntroducaoDelegates\IntroducaoDelegates\bin\Debug\net9.0\IntroducaoDelegates.runtimeconfig.json
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção13\Introdução aos Delegates\IntroducaoDelegates\IntroducaoDelegates\bin\Debug\net9.0\IntroducaoDelegates.dll
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção13\Introdução aos Delegates\IntroducaoDelegates\IntroducaoDelegates\bin\Debug\net9.0\IntroducaoDelegates.pdb
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção13\Introdução aos Delegates\IntroducaoDelegates\IntroducaoDelegates\obj\Debug\net9.0\IntroducaoDelegates.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção13\Introdução aos Delegates\IntroducaoDelegates\IntroducaoDelegates\obj\Debug\net9.0\IntroducaoDelegates.AssemblyInfoInputs.cache
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção13\Introdução aos Delegates\IntroducaoDelegates\IntroducaoDelegates\obj\Debug\net9.0\IntroducaoDelegates.AssemblyInfo.cs
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção13\Introdução aos Delegates\IntroducaoDelegates\IntroducaoDelegates\obj\Debug\net9.0\IntroducaoDelegates.csproj.CoreCompileInputs.cache
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção13\Introdução aos Delegates\IntroducaoDelegates\IntroducaoDelegates\obj\Debug\net9.0\IntroducaoDelegates.dll
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção13\Introdução aos Delegates\IntroducaoDelegates\IntroducaoDelegates\obj\Debug\net9.0\refint\IntroducaoDelegates.dll
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção13\Introdução aos Delegates\IntroducaoDelegates\IntroducaoDelegates\obj\Debug\net9.0\IntroducaoDelegates.pdb
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção13\Introdução aos Delegates\IntroducaoDelegates\IntroducaoDelegates\obj\Debug\net9.0\IntroducaoDelegates.genruntimeconfig.cache
+C:\Users\gamer\OneDrive\Documentos\Curso C# POO UDEMY\Exercicios\Seção13\Introdução aos Delegates\IntroducaoDelegates\IntroducaoDelegates\obj\Debug\net9.0\ref\IntroducaoDelegates.dll
